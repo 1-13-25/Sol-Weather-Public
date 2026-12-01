@@ -1,0 +1,67 @@
+int temp;
+int cloud cover; 
+int precipitation;
+
+string weather;
+
+if cloud cover == 0 
+	weather + "Clear"
+else if cloud cover == 1 || 2
+	weather + "A few clouds"
+
+else if cloud cover == 3 || 4
+	weather + "Scattered clouds"
+
+else if cloud cover == 5 || 6 || 7
+ 	weather + "Broken Clouds"
+
+else if == 8
+	weather + "Overcast"
+
+else 
+	throw error "Incorrect cloud cover value"
+
+if temp < 0
+	weather + "Freezing"
+
+else if temp > 0 && temp < 50
+	weather + "Cold"
+
+else if temp > 50 && temp < 60
+	weather + "Cool"
+
+else if temp > 60 && temp < 70
+	weather + "Mild"
+
+else if temp > 70 && temp < 80
+	weather + "Warm"
+
+else if temp > 80 && temp < 90
+	weather + "Hot"
+
+else if temp < 100
+	weather + "Very Hot"
+
+else
+	throw error "Incorrect temp value"
+
+if precip == 0 
+	return weather
+
+else if precip > 10 && precip < 30
+	weather + "light rain"
+
+else if precip > 30 && precip < 60
+	weather + "rain"
+
+else if precip > 60 && precip < 80
+	weather + "heavy rain"
+
+else if precip > 80 
+	weather + "very heavy rain
+
+else 
+	throw error "incorrect precip value"
+
+return weather
+
