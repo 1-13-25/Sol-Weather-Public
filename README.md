@@ -1,6 +1,12 @@
 # sol-weather
-Sol is a minimal weather app based on open source weather apis with no ads. 
+Sol is a minimal weather app based on open source weather apis with no ads. Created for CS370
 
+
+HOW TO ACTUALLY VIEW THE FILES
+1. Install 7zip.
+2. Download Sujal Test 2.7z.001 and Sujal Test 2.7z.002 from repo
+3. Place both archives in a folder and combine into a single .7z file via 7zip
+4. Extract files via 7zip
 
 
 Known Issues:
